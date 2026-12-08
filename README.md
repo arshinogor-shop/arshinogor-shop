@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Welcome to Arshinogor
 
-<!--
-**arshinogor-shop/arshinogor-shop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Sowmen Barua
+**Beginner Web & App Developer**
 
-Here are some ideas to get you started:
+🌐 Website: https://arshinogor.shop
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- Learning Web Development
+- Learning Android App Development
+- Interested in E-commerce Projects
+- Exploring GitHub and Open Source
+
+### 🛠️ My Goals
+- Build modern websites
+- Develop Android applications
+- Create E-commerce platforms
+- Learn new technologies
+
+### 🌐 Connect With Me
+- Website: https://arshinogor.shop
+- Facebook: https://www.facebook.com/arshinogorgroup
+- Instagram: https://www.instagram.com/arshinogorbd
+
+---
+⭐ Thank you for visiting my GitHub Profile!
